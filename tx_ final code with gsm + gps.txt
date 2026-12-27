@@ -121,7 +121,7 @@ void sendSMS(const char *message = "Crash Detected!") {
   delay(1000);
 
   // Send command to set the recipient phone number (replace with your number)
-  sim900.println("AT+CMGS=\"+8801627978697\""); // replace with your number
+  sim900.println("AT+CMGS=\"+8801XXXXXXXXX\""); // replace with your number
   delay(1000);
 
   // Send the SMS content
